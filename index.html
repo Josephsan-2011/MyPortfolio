@@ -38,8 +38,7 @@
     <header class="site-header">
         <div class="container header-inner">
             <div class="brand">
-                <img src="logo.png" alt="Logo" class="brand-logo" width="36" height="36">
-                <span class="brand-name">Jo</span>
+                <a href="index.html"><img src="logo.png" alt="Logo" class="brand-logo" width="112" height="112"></a>
             </div>
             <nav class="site-nav" aria-label="Primary">
                 <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
@@ -48,16 +47,15 @@
                     <span class="bar"></span>
                 </button>
                 <ul id="nav-menu" class="nav-menu">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="about.html#skills">Skills</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
             <div class="theme-switcher" role="group" aria-label="Theme switcher">
-                <button class="theme-btn" data-theme="light" aria-label="Light theme">◑</button>
-                <button class="theme-btn" data-theme="dark" aria-label="Dark theme">◐</button>
-                <button class="theme-btn" data-theme="glass" aria-label="Liquid glass theme">◎</button>
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode"><span class="theme-toggle-icon" aria-hidden="true"></span></button>
             </div>
         </div>
     </header>
@@ -77,126 +75,31 @@
                     <p class="lead fade-reveal" style="--fade-delay: 80ms;">
                         I'm Joseph San, a professional web developer specializing in responsive websites, frontend development, and modern web technologies. I create elegant, performant web experiences with a focus on accessibility and user experience.
                     </p>
-                    <div class="cta fade-reveal" style="--fade-delay: 160ms;">
-                        <a href="#projects" class="btn primary">View Projects</a>
-                        <a href="#contact" class="btn">Contact</a>
-                    </div>
-                </div>
-                <div class="hero-visual fade-reveal" style="--fade-delay: 240ms;">
-                    <div class="glass-card avatar-card">
-                        <img src="logo.png" alt="Joseph San avatar" class="avatar" width="96" height="96">
-                        <div class="avatar-meta">
-                            <strong>Joseph San</strong>
-                            <span>Professional Web Developer</span>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="about" class="section">
-            <div class="container grid-2">
-                <div class="fade-reveal">
-                    <h2>About Joseph San</h2>
-                    <p>
-                        I'm Joseph San, a professional web developer with expertise in creating responsive websites, frontend development, and modern web applications. I specialize in building user-friendly interfaces with focus on performance, accessibility, and cutting-edge web technologies.
-                    </p>
-                </div>
-                <div class="fade-reveal">
-                    <div class="glass-card stats">
-                        <div>
-                            <span class="stat">5+</span>
-                            <span class="label">Years Experience</span>
-                        </div>
-                        <div>
-                            <span class="stat">30+</span>
-                            <span class="label">Projects</span>
-                        </div>
-                        <div>
-                            <span class="stat">100ms</span>
-                            <span class="label">Target TTI</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="section">
+        <section class="section" aria-label="What I offer">
             <div class="container">
-                <h2 class="fade-reveal">Projects</h2>
-                <div class="projects-grid">
-                    <article class="project-card glass-card fade-reveal">
-                        <div class="project-media">
-                            <img src="Screenshot 2025-08-14 at 2.45.52 PM.png" alt="Joe's Beauty Salon website screenshot" class="project-image">
-                        </div>
-                        <div class="project-body">
-                            <h3>Joe's Beauty Salon</h3>
-                            <p>Comprehensive beauty salon website featuring services, gallery, reviews, and booking system. Built with modern web technologies.</p>
-                            <div class="tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>Responsive</span>
-                            </div>
-                            <a href="https://josephsan-2011.github.io/beautyweb/" target="_blank" rel="noopener noreferrer" class="btn primary project-link">
-                                View Website
-                            </a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="section">
-            <div class="container">
-                <h2 class="fade-reveal">Skills</h2>
-                <ul class="chip-list fade-reveal">
-                    <li>Semantic HTML</li>
-                    <li>Modern CSS</li>
-                    <li>JavaScript</li>
-                    <li>Animations</li>
-                    <li>Accessibility</li>
-                    <li>Performance</li>
-                    <li>Design Systems</li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="container grid-2">
-                <div class="fade-reveal">
-                    <h2>Contact</h2>
-                    <p>Have a project in mind or want to collaborate? Let’s talk.</p>
-                    <div class="contact-details glass-card" aria-label="Direct contact details">
-                        <ul class="contact-list">
-                            <li>
-                                <a href="tel:+15157186102" aria-label="Call phone number (515) 718-6102" class="btn">
-                                    Call: (515) 718-6102
-                                </a>
-                            </li>
-                            <li>
-                                <a href="mailto:1josephsan@gmail.com" aria-label="Email 1josephsan at gmail dot com" class="btn">
-                                    Email: 1josephsan@gmail.com
-                                </a>
-                            </li>
-                        </ul>
+                <h2 class="fade-reveal">What I Offer</h2>
+                <div class="grid-2" style="gap: 24px;">
+                    <div class="glass-card fade-reveal" style="padding: 20px;">
+                        <h3 style="margin: 0 0 8px;">Responsive Design</h3>
+                        <p class="muted" style="margin: 0;">Every site I build works beautifully on phones, tablets, and desktops. Mobile-first and fluid layouts are standard.</p>
+                    </div>
+                    <div class="glass-card fade-reveal" style="padding: 20px;">
+                        <h3 style="margin: 0 0 8px;">Fast & Accessible</h3>
+                        <p class="muted" style="margin: 0;">I focus on performance and accessibility so your users get a smooth experience and your content reaches everyone.</p>
+                    </div>
+                    <div class="glass-card fade-reveal" style="padding: 20px;">
+                        <h3 style="margin: 0 0 8px;">Modern Stack</h3>
+                        <p class="muted" style="margin: 0;">Semantic HTML, modern CSS, and JavaScript where it adds value. Clean, maintainable code you can build on.</p>
+                    </div>
+                    <div class="glass-card fade-reveal" style="padding: 20px;">
+                        <h3 style="margin: 0 0 8px;">Collaboration</h3>
+                        <p class="muted" style="margin: 0;">I work closely with you to understand goals and deliver solutions that fit your brand and timeline.</p>
                     </div>
                 </div>
-                <form class="contact-form glass-card fade-reveal" aria-label="Contact form">
-                    <label>
-                        <span>Name</span>
-                        <input type="text" name="name" placeholder="Your name" required>
-                    </label>
-                    <label>
-                        <span>Email</span>
-                        <input type="email" name="email" placeholder="you@example.com" required>
-                    </label>
-                    <label class="full">
-                        <span>Message</span>
-                        <textarea name="message" rows="4" placeholder="Tell me about your project" required></textarea>
-                    </label>
-                    <button type="submit" class="btn primary">Send</button>
-                </form>
             </div>
         </section>
     </main>

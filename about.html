@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>About | Joseph San - Web Developer | Jowebs</title>
+    <meta name="description" content="Learn about Joseph San, a professional web developer specializing in responsive websites, frontend development, and modern web technologies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <a href="index.html"><img src="logo.png" alt="Logo" class="brand-logo" width="112" height="112"></a>
+            </div>
+            <nav class="site-nav" aria-label="Primary">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="about.html#skills">Skills</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="theme-switcher" role="group" aria-label="Theme switcher">
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode"><span class="theme-toggle-icon" aria-hidden="true"></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section id="about" class="section page-hero">
+            <div class="container grid-2">
+                <div class="fade-reveal">
+                    <h1>About Joseph San</h1>
+                    <p>
+                        I'm Joseph San, a professional web developer with expertise in creating responsive websites, frontend development, and modern web applications. I specialize in building user-friendly interfaces with focus on performance, accessibility, and cutting-edge web technologies.
+                    </p>
+                    <p>
+                        I've spent years turning ideas into clean, fast websites that work everywhere. Whether it's a small business site, a portfolio, or a more complex web app, I focus on clarity in code and a great experience for your users.
+                    </p>
+                    <h3 style="margin-top: 24px; margin-bottom: 8px;">My Approach</h3>
+                    <ul style="margin: 0; padding-left: 1.2em; color: var(--muted);">
+                        <li>Understand your goals and audience first</li>
+                        <li>Design and build with mobile and accessibility in mind</li>
+                        <li>Keep things simple and maintainable</li>
+                        <li>Deliver on time and stay in touch after launch</li>
+                    </ul>
+                </div>
+                <div class="fade-reveal">
+                    <div class="glass-card stats">
+                        <div>
+                            <span class="stat">5+</span>
+                            <span class="label">Years Experience</span>
+                        </div>
+                        <div>
+                            <span class="stat">30+</span>
+                            <span class="label">Projects</span>
+                        </div>
+                        <div>
+                            <span class="stat">100ms</span>
+                            <span class="label">Target TTI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-label="Background">
+            <div class="container">
+                <h2 class="fade-reveal">Background</h2>
+                <p class="fade-reveal muted" style="max-width: 65ch;">
+                    I've worked with clients across industries—from local businesses to startups—helping them establish a strong web presence. I stay current with best practices and tools so the solutions I build are both reliable and future-friendly. When I'm not coding, I enjoy exploring new frameworks and contributing to open-source projects.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="fade-reveal">Skills</h2>
+                <ul class="chip-list fade-reveal">
+                    <li>Semantic HTML</li>
+                    <li>Modern CSS</li>
+                    <li>JavaScript</li>
+                    <li>Animations</li>
+                    <li>Accessibility</li>
+                    <li>Performance</li>
+                    <li>Design Systems</li>
+                </ul>
+                <p class="fade-reveal muted" style="margin-top: 20px; max-width: 55ch;">I use these technologies daily and keep adding new ones as the web evolves. If you need something specific for your project, <a href="contact.html" style="color: var(--primary);">get in touch</a> and we can discuss.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Jo Webs. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
